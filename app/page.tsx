@@ -390,11 +390,6 @@ export default function Home() {
                 ))}
               </div>
 
-              <ImageSlot
-                asset="hierarchy-diagram.png"
-                caption="Information hierarchy diagram — question-driven order, gating mapped to sections."
-                aspect="wide"
-              />
             </section>
 
             <Divider />
