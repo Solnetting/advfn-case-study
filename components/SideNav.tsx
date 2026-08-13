@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 const NAV_ITEMS = [
   { id: "intro", label: "Intro" },
   { id: "brief", label: "Brief" },
-  { id: "starting-point", label: "Starting Point" },
+  { id: "starting-point", label: "Blank Slate" },
   { id: "hierarchy", label: "Hierarchy" },
   { id: "layout", label: "Layout" },
   { id: "hero", label: "Hero" },

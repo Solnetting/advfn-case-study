@@ -98,11 +98,11 @@ export default function Home() {
               <SectionLabel n="01" text="Intro" />
 
               <h1 className="text-[36px] lg:text-[48px] font-bold tracking-tight text-[#111] leading-[1.1] mb-5">
-                Redesigning the<br />Analyst Ratings Page
+                Designing the<br />Analyst Ratings Page
               </h1>
 
               <p className="text-[18px] leading-relaxed text-[#5a5956] font-medium mb-2">
-                ADVFN · Analyst Ratings across five brands
+                ADVFN · A new page across five brands
               </p>
 
               <div className="flex flex-wrap gap-2 mb-8">
@@ -114,12 +114,12 @@ export default function Home() {
               </div>
 
               <Body>
-                The brief was to design an Analyst Ratings page that works
-                across five brands — ADVFN UK, ADVFN Brazil, InvestorsHub,
-                HotCopper, and Stockhouse — serves free and paid users
-                appropriately, and integrates advertising placements without
-                harming the research experience. The chosen reference brand
-                for this case study is <strong>ADVFN UK</strong>.
+                ADVFN had no Analyst Ratings page. The brief was to design one
+                from scratch — a page that works across five brands (ADVFN UK,
+                ADVFN Brazil, InvestorsHub, HotCopper, and Stockhouse), serves
+                free and paid users appropriately, and integrates advertising
+                placements without harming the research experience. The chosen
+                reference brand for this case study is <strong>ADVFN UK</strong>.
               </Body>
 
               <div className="mt-10">
@@ -141,11 +141,11 @@ export default function Home() {
               <SectionHeading>The Brief &amp; Constraints</SectionHeading>
 
               <Body>
-                The task covered a full-page design within an existing
-                product: the quote header (inheriting the stock header and tab
-                navigation), analyst ratings content, gated states for premium
-                data, and advertising placements — all responsive across
-                desktop, tablet, and mobile.
+                The task was to design a net-new page within an existing
+                product shell: the quote header (inheriting the stock header
+                and tab navigation), analyst ratings content, gated states for
+                premium data, and advertising placements — all responsive
+                across desktop, tablet, and mobile.
               </Body>
 
               <div className="mb-6 max-w-[640px]">
@@ -218,8 +218,8 @@ export default function Home() {
               </div>
 
               <ImageSlot
-                asset="existing-page.png"
-                caption="The current ADVFN design — the starting point handed over at brief."
+                asset="competitor-benchmark.png"
+                caption="Competitor benchmark — MarketBeat, TipRanks, Simply Wall St reviewed for content scope and gating patterns."
                 aspect="wide"
               />
             </section>
@@ -231,28 +231,30 @@ export default function Home() {
             ═══════════════════════════════════════════════════ */}
             <section id="starting-point" className="mb-24">
               <SectionLabel n="03" text="Starting Point" />
-              <SectionHeading>What Existed</SectionHeading>
+              <SectionHeading>No Page to Start From</SectionHeading>
 
               <Body>
-                The existing page showed a flat visual gauge for consensus
-                rating and a basic ratings table — functional but dated. The
-                hierarchy was data-driven rather than question-driven, and
-                several categories that investors need (actions log, trend
-                chart, events, risks, news, FAQ) were absent entirely.
+                ADVFN had no Analyst Ratings page at all — not a dated one,
+                not a placeholder. The starting point was a blank tab in an
+                existing product and a brief. Competitor research became the
+                primary reference: MarketBeat, TipRanks, Simply Wall St, and
+                Refinitiv were reviewed for content scope, information
+                hierarchy, and gating patterns.
               </Body>
 
               <Callout>
-                <strong>Key weaknesses identified:</strong> dated flat gauge
-                with no clear scoring, rating taxonomy ambiguity (Outperform
-                reads stronger than Buy yet ranks below it), single FY column
-                for estimates, no gating UI, no analyst actions or trend data,
-                no rail content, no conversion path from free to paid.
+                <strong>What the competitor audit surfaced:</strong> most
+                platforms lead with a verdict (Buy / Hold / Sell equivalent),
+                then evidence. Gating varies — TipRanks gates by tier toggle,
+                MarketBeat gates at the data-point level. None surface
+                analyst actions and consensus trend on the same page as the
+                ratings table. That gap became a structural opportunity.
               </Callout>
 
               <div className="mt-8">
                 <ImageSlot
-                  asset="existing-page-annotated.png"
-                  caption="Annotated audit of the current page — gaps and hierarchy issues marked."
+                  asset="competitor-audit.png"
+                  caption="Competitor audit — content scope and gating patterns across MarketBeat, TipRanks, Simply Wall St."
                   aspect="wide"
                 />
               </div>
